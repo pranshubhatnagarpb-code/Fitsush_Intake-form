@@ -67,10 +67,10 @@ export type WizardState = {
   // body measurements & vitals
   bloodGroup?: "A+" | "A-" | "B+" | "B-" | "AB+" | "AB-" | "O+" | "O-" | "unknown";
   targetWeightKg?: number;
-  waistNavelCm?: number;
-  waistThinnestCm?: number;
-  hipCm?: number;
-  neckCm?: number;
+  waistNavelIn?: number;
+  waistThinnestIn?: number;
+  hipIn?: number;
+  neckIn?: number;
   bloodPressure?: string;
   pulseRate?: number;
   heaviestWeightKg?: number;
@@ -329,10 +329,10 @@ export function buildPayload(s: WizardState): SubmissionInput {
     bodyMeasurements: stripEmpty({
       bloodGroup: s.bloodGroup,
       targetWeightKg: s.targetWeightKg,
-      waistNavelCm: s.waistNavelCm,
-      waistThinnestCm: s.waistThinnestCm,
-      hipCm: s.hipCm,
-      neckCm: s.neckCm,
+      waistNavelIn: s.waistNavelIn,
+      waistThinnestIn: s.waistThinnestIn,
+      hipIn: s.hipIn,
+      neckIn: s.neckIn,
       bloodPressure: s.bloodPressure,
       pulseRate: s.pulseRate,
       heaviestWeightKg: s.heaviestWeightKg,

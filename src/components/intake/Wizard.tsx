@@ -1021,41 +1021,45 @@ function OptionalSections({ state, set }: { state: WizardState; set: SetFn }) {
           <div>
             <FieldLabel>Waist at navel</FieldLabel>
             <NumberStepper
-              value={state.waistNavelCm}
-              onChange={(v) => set("waistNavelCm", v)}
-              min={20}
-              max={200}
-              suffix="cm"
+              value={state.waistNavelIn}
+              onChange={(v) => set("waistNavelIn", v)}
+              min={8}
+              max={80}
+              step={0.5}
+              suffix="in"
             />
           </div>
           <div>
             <FieldLabel>Waist at thinnest</FieldLabel>
             <NumberStepper
-              value={state.waistThinnestCm}
-              onChange={(v) => set("waistThinnestCm", v)}
-              min={20}
-              max={200}
-              suffix="cm"
+              value={state.waistThinnestIn}
+              onChange={(v) => set("waistThinnestIn", v)}
+              min={8}
+              max={80}
+              step={0.5}
+              suffix="in"
             />
           </div>
           <div>
             <FieldLabel>Hip</FieldLabel>
             <NumberStepper
-              value={state.hipCm}
-              onChange={(v) => set("hipCm", v)}
-              min={20}
-              max={200}
-              suffix="cm"
+              value={state.hipIn}
+              onChange={(v) => set("hipIn", v)}
+              min={8}
+              max={80}
+              step={0.5}
+              suffix="in"
             />
           </div>
           <div>
             <FieldLabel>Neck</FieldLabel>
             <NumberStepper
-              value={state.neckCm}
-              onChange={(v) => set("neckCm", v)}
-              min={10}
-              max={100}
-              suffix="cm"
+              value={state.neckIn}
+              onChange={(v) => set("neckIn", v)}
+              min={4}
+              max={40}
+              step={0.5}
+              suffix="in"
             />
           </div>
           <div>
